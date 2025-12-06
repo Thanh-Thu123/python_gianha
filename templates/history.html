@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Lịch sử tìm kiếm</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(120deg,#43cea2, #185a9d);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh; /* Đảm bảo trang luôn full chiều cao */
+      margin: 0;
+      padding: 20px 0; /* Thêm padding nếu nội dung dài */
+    }
+
+    /* Container kính mờ */
+    .container {
+      background-color: rgba(255, 255, 255, 0.1); 
+      border: 1px solid rgba(255, 255, 255, 0.3); 
+      border-radius: 15px;
+      padding: 40px 30px;
+      width: 90%; /* Cho phép container rộng hơn */
+      max-width: 600px; /* Tăng max-width cho bảng */
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); 
+      backdrop-filter: blur(5px); 
+      -webkit-backdrop-filter: blur(5px); 
+      text-align: center;
+      box-sizing: border-box;
+      color: white; /* Màu chữ mặc định là trắng */
+    }
+
+    h2 {
+      color: white; 
+      margin-bottom: 25px;
+    }
+
+    /* SỬA: Tùy chỉnh bảng */
+    table {
+      width: 100%;
+      border-collapse: collapse; /* Gộp viền */
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+
+    /* SỬA: Tùy chỉnh ô tiêu đề (header) */
+    th {
+      background-color: rgba(255, 255, 255, 0.2); /* Nền mờ cho header */
+      padding: 12px 15px;
+      text-align: left;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    
+    /* SỬA: Tùy chỉnh ô nội dung (data) */
+    td {
+      padding: 10px 15px;
+      text-align: left;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.3); /* Viền mờ cho mỗi hàng */
+    }
+    
+    /* Bỏ viền cho hàng cuối cùng */
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    p {
+      margin-top: 15px;
+      font-size: 14px;
+      color: white;
+    }
+    
+    a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold; 
+      display: inline-block;
+      margin-top: 5px;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Lịch sử tìm kiếm của {{ username }}</h2>
+    
+    <table>
+      <thead>
+      <tr>
+        <th>Thời gian</th>
+        <th>Dữ liệu tìm kiếm</th>
+        <th>Số kết quả</th>
+      </tr>
+      </thead>
+      
+          <tbody>
+    {% for history in histories %}
+    <tr>
+        <td>{{ history.local_created_at.strftime('%Y-%m-%d %H:%M:%S') }}</td>
+        
+        <td>
+            <ul style="list-style: none; padding-left: 0; text-align: left; margin: 0;">
+            {% for key, value in history.parsed_data.items() %}
+                {% set display_value = value | string | lower %}
+                {% if display_value and display_value not in ['0', '0.0', ''] and key != 'price_max' %}
+                    <li style="margin-bottom: 3px;">
+                        <strong>{{ key|replace("_", " ")|title }}:</strong> {{ value }}
+                    </li>
+                {% endif %}
+            {% endfor %}
+            </ul>
+        </td>
+        <td>{{ history.result_count }}</td>
+    </tr>
+    {% endfor %}
+</tbody>
+         
+        
+    </table>
+
+    <p><a href="{{ url_for('index') }}">Quay lại trang tìm kiếm</a></p>
+    <p><a href="{{ url_for('logout') }}">Đăng xuất</a></p>
+  </div>
+</body>
+</html>

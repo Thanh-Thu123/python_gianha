@@ -1,0 +1,914 @@
+0
+area
+bedrooms_num
+bathrooms_num
+type_Bán
+type_Cho Thuê
+"location_An Dương, Hải Phòng"
+"location_An Lão, Hải Phòng"
+"location_An Minh, Kiên Giang"
+"location_An Nhơn, Bình Định"
+"location_Ba Vì, Hà Nội"
+"location_Ba Đình, Hà Nội"
+"location_Ba Đồn, Quảng Bình"
+"location_Biên Hòa, Đồng Nai"
+"location_Buôn Hồ, Đắk Lắk"
+"location_Buôn Ma Thuột, Đắk Lắk"
+"location_Buôn Đôn, Đắk Lắk"
+"location_Bà Rịa, Bà Rịa Vũng Tàu"
+"location_Bàu Bàng, Bình Dương"
+"location_Bác Ái, Ninh Thuận"
+"location_Bát Xát, Lào Cai"
+"location_Bình Chánh, Hồ Chí Minh"
+"location_Bình Long, Bình Phước"
+"location_Bình Lục, Hà Nam"
+"location_Bình Minh, Vĩnh Long"
+"location_Bình Sơn, Quảng Ngãi"
+"location_Bình Thạnh, Hồ Chí Minh"
+"location_Bình Thủy, Cần Thơ"
+"location_Bình Tân, Hồ Chí Minh"
+"location_Bình Tân, Vĩnh Long"
+"location_Bình Xuyên, Vĩnh Phúc"
+"location_Bình Đại, Bến Tre"
+"location_Bù Đăng, Bình Phước"
+"location_Bù Đốp, Bình Phước"
+"location_Bạc Liêu, Bạc Liêu"
+"location_Bảo Lâm, Lâm Đồng"
+"location_Bảo Lộc, Lâm Đồng"
+"location_Bắc Bình, Bình Thuận"
+"location_Bắc Giang, Bắc Giang"
+"location_Bắc Hà, Lào Cai"
+"location_Bắc Kạn, Bắc Kạn"
+"location_Bắc Ninh, Bắc Ninh"
+"location_Bắc Trà My, Quảng Nam"
+"location_Bắc Tân Uyên, Bình Dương"
+"location_Bắc Từ Liêm, Hà Nội"
+"location_Bến Cát, Bình Dương"
+"location_Bến Cầu, Tây Ninh"
+"location_Bến Lức, Long An"
+"location_Bến Tre, Bến Tre"
+"location_Bỉm Sơn, Thanh Hóa"
+"location_Bố Trạch, Quảng Bình"
+"location_Cai Lậy, Tiền Giang"
+"location_Cam Lâm, Khánh Hòa"
+"location_Cam Ranh, Khánh Hòa"
+"location_Cao Bằng, Cao Bằng"
+"location_Cao Lãnh, Đồng Tháp"
+"location_Cao Phong, Hòa Bình"
+"location_Châu Thành A, Hậu Giang"
+"location_Châu Thành, Bến Tre"
+"location_Châu Thành, Hậu Giang"
+"location_Châu Thành, Kiên Giang"
+"location_Châu Thành, Long An"
+"location_Châu Thành, Tiền Giang"
+"location_Châu Thành, Tây Ninh"
+"location_Châu Thành, Đồng Tháp"
+"location_Châu Đốc, An Giang"
+"location_Châu Đức, Bà Rịa Vũng Tàu"
+"location_Chí Linh, Hải Dương"
+"location_Chơn Thành, Bình Phước"
+"location_Chư Păh, Gia Lai"
+"location_Chư Sê, Gia Lai"
+"location_ChưPRông, Gia Lai"
+"location_Chương Mỹ, Hà Nội"
+"location_Chợ Gạo, Tiền Giang"
+"location_Chợ Lách, Bến Tre"
+"location_Chợ Mới, An Giang"
+"location_Cà Mau, Cà Mau"
+"location_Càng Long, Trà Vinh"
+"location_Cái Bè, Tiền Giang"
+"location_Cái Răng, Cần Thơ"
+"location_Cát Hải, Hải Phòng"
+"location_Cư Jút, Đắk Nông"
+"location_Cư Kuin, Đắk Lắk"
+"location_Cư M'gar, Đắk Lắk"
+"location_Cần Giuộc, Long An"
+"location_Cần Giờ, Hồ Chí Minh"
+"location_Cần Đước, Long An"
+"location_Cầu Giấy, Hà Nội"
+"location_Cầu Ngang, Trà Vinh"
+"location_Cẩm Giàng, Hải Dương"
+"location_Cẩm Khê, Phú Thọ"
+"location_Cẩm Lệ, Đà Nẵng"
+"location_Cẩm Mỹ, Đồng Nai"
+"location_Cẩm Phả, Quảng Ninh"
+"location_Củ Chi, Hồ Chí Minh"
+"location_Cửa Lò, Nghệ An"
+"location_Di Linh, Lâm Đồng"
+"location_Diên Khánh, Khánh Hòa"
+"location_Diễn Châu, Nghệ An"
+"location_Duy Tiên, Hà Nam"
+"location_Duy Xuyên, Quảng Nam"
+"location_Dăk GLong, Đắk Nông"
+"location_Dăk Mil, Đắk Nông"
+"location_Dăk R'Lấp, Đắk Nông"
+"location_Dăk Song, Đắk Nông"
+"location_Dĩ An, Bình Dương"
+"location_Dương Kinh, Hải Phòng"
+"location_Dương Minh Châu, Tây Ninh"
+"location_Dầu Tiếng, Bình Dương"
+"location_Ea H'Leo, Đắk Lắk"
+"location_Gia Bình, Bắc Ninh"
+"location_Gia Lâm, Hà Nội"
+"location_Gia Lộc, Hải Dương"
+"location_Gia Nghĩa, Đắk Nông"
+"location_Gia Viễn, Ninh Bình"
+"location_Giao Thủy, Nam Định"
+"location_Gio Linh, Quảng Trị"
+"location_Gò Công Tây, Tiền Giang"
+"location_Gò Công Đông, Tiền Giang"
+"location_Gò Công, Tiền Giang"
+"location_Gò Dầu, Tây Ninh"
+"location_Gò Vấp, Hồ Chí Minh"
+"location_Hai Bà Trưng, Hà Nội"
+"location_Hiệp Hòa, Bắc Giang"
+"location_Hoa Lư, Ninh Bình"
+"location_Hoài Đức, Hà Nội"
+"location_Hoàn Kiếm, Hà Nội"
+"location_Hoàng Mai, Hà Nội"
+"location_Hoàng Mai, Nghệ An"
+"location_Hoằng Hóa, Thanh Hóa"
+"location_Huyện Cai Lậy, Tiền Giang"
+"location_Huyện Cao Lãnh, Đồng Tháp"
+"location_Huyện Hồng Ngự, Đồng Tháp"
+"location_Huế, Thừa Thiên Huế"
+"location_Hà Tiên, Kiên Giang"
+"location_Hà Tĩnh, Hà Tĩnh"
+"location_Hà Đông, Hà Nội"
+"location_Hàm Thuận Bắc, Bình Thuận"
+"location_Hàm Thuận Nam, Bình Thuận"
+"location_Hàm Tân, Bình Thuận"
+"location_Hòa Bình, Hòa Bình"
+"location_Hòa Thành, Tây Ninh"
+"location_Hòa Vang, Đà Nẵng"
+"location_Hóc Môn, Hồ Chí Minh"
+"location_Hưng Hà, Thái Bình"
+"location_Hưng Nguyên, Nghệ An"
+"location_Hưng Yên, Hưng Yên"
+"location_Hương Khê, Hà Tĩnh"
+"location_Hương Thủy, Thừa Thiên Huế"
+"location_Hạ Hòa, Phú Thọ"
+"location_Hạ Long, Quảng Ninh"
+"location_Hải An, Hải Phòng"
+"location_Hải Châu, Đà Nẵng"
+"location_Hải Dương, Hải Dương"
+"location_Hải Hậu, Nam Định"
+"location_Hải Lăng, Quảng Trị"
+"location_Hồng Bàng, Hải Phòng"
+"location_Hội An, Quảng Nam"
+"location_Hớn Quản, Bình Phước"
+"location_Ia Grai, Gia Lai"
+"location_KBang, Gia Lai"
+"location_Khoái Châu, Hưng Yên"
+"location_Khánh Vĩnh, Khánh Hòa"
+"location_Kim Bôi, Hòa Bình"
+"location_Kim Bảng, Hà Nam"
+"location_Kim Thành, Hải Dương"
+"location_Kim Động, Hưng Yên"
+"location_Kinh Môn, Hải Dương"
+"location_Kiến An, Hải Phòng"
+"location_Kiến Thụy, Hải Phòng"
+"location_Kiến Tường, Long An"
+"location_Kon Plông, Kon Tum"
+"location_Krông Buk, Đắk Lắk"
+"location_Krông Năng, Đắk Lắk"
+"location_Krông Pắc, Đắk Lắk"
+"location_Kỳ Anh, Hà Tĩnh"
+"location_La Gi, Bình Thuận"
+"location_Lai Vung, Đồng Tháp"
+"location_Liên Chiểu, Đà Nẵng"
+"location_Long Biên, Hà Nội"
+"location_Long Hồ, Vĩnh Long"
+"location_Long Khánh, Đồng Nai"
+"location_Long Thành, Đồng Nai"
+"location_Long Xuyên, An Giang"
+"location_Long Điền, Bà Rịa Vũng Tàu"
+"location_Long Đất, Bà Rịa Vũng Tàu"
+"location_Lào Cai, Lào Cai"
+"location_Lâm Hà, Lâm Đồng"
+"location_Lâm Thao, Phú Thọ"
+"location_Lê Chân, Hải Phòng"
+"location_Lý Nhân, Hà Nam"
+"location_Lý Sơn, Quảng Ngãi"
+"location_Lăk, Đắk Lắk"
+"location_Lương Sơn, Hòa Bình"
+"location_Lương Tài, Bắc Ninh"
+"location_Lạc Dương, Lâm Đồng"
+"location_Lạc Sơn, Hòa Bình"
+"location_Lạc Thủy, Hòa Bình"
+"location_Lạng Giang, Bắc Giang"
+"location_Lấp Vò, Đồng Tháp"
+"location_Lập Thạch, Vĩnh Phúc"
+"location_Lộc Ninh, Bình Phước"
+"location_Lục Nam, Bắc Giang"
+"location_Lục Ngạn, Bắc Giang"
+"location_Mai Châu, Hòa Bình"
+"location_Mê Linh, Hà Nội"
+"location_Móng Cái, Quảng Ninh"
+"location_Mỏ Cày Bắc, Bến Tre"
+"location_Mỏ Cày Nam, Bến Tre"
+"location_Mộ Đức, Quảng Ngãi"
+"location_Mộc Châu, Sơn La"
+"location_Mỹ Hào, Hưng Yên"
+"location_Mỹ Tho, Tiền Giang"
+"location_Mỹ Đức, Hà Nội"
+"location_Nam Giang, Quảng Nam"
+"location_Nam Sách, Hải Dương"
+"location_Nam Trực, Nam Định"
+"location_Nam Từ Liêm, Hà Nội"
+"location_Nam Định, Nam Định"
+"location_Nga Sơn, Thanh Hóa"
+"location_Nghi Lộc, Nghệ An"
+"location_Nghi Sơn, Thanh Hóa"
+"location_Nghi Xuân, Hà Tĩnh"
+"location_Nghĩa Hưng, Nam Định"
+"location_Ngã Bảy, Hậu Giang"
+"location_Ngô Quyền, Hải Phòng"
+"location_Ngũ Hành Sơn, Đà Nẵng"
+"location_Ngọc Lặc, Thanh Hóa"
+"location_Nha Trang, Khánh Hòa"
+"location_Nho Quan, Ninh Bình"
+"location_Nhà Bè, Hồ Chí Minh"
+"location_Nhơn Trạch, Đồng Nai"
+"location_Ninh Bình, Ninh Bình"
+"location_Ninh Hòa, Khánh Hòa"
+"location_Ninh Hải, Ninh Thuận"
+"location_Ninh Kiều, Cần Thơ"
+"location_Ninh Phước, Ninh Thuận"
+"location_Ninh Sơn, Ninh Thuận"
+"location_Nông Cống, Thanh Hóa"
+"location_Núi Thành, Quảng Nam"
+"location_Phan Rang-Tháp Chàm, Ninh Thuận"
+"location_Phan Thiết, Bình Thuận"
+"location_Phong Điền, Cần Thơ"
+"location_Phong Điền, Thừa Thiên Huế"
+"location_Phù Cát, Bình Định"
+"location_Phù Cừ, Hưng Yên"
+"location_Phù Mỹ, Bình Định"
+"location_Phù Ninh, Phú Thọ"
+"location_Phú Bình, Thái Nguyên"
+"location_Phú Giáo, Bình Dương"
+"location_Phú Hòa, Phú Yên"
+"location_Phú Lộc, Thừa Thiên Huế"
+"location_Phú Mỹ, Bà Rịa Vũng Tàu"
+"location_Phú Nhuận, Hồ Chí Minh"
+"location_Phú Ninh, Quảng Nam"
+"location_Phú Quốc, Kiên Giang"
+"location_Phú Riềng, Bình Phước"
+"location_Phú Thọ, Phú Thọ"
+"location_Phú Vang, Thừa Thiên Huế"
+"location_Phú Xuyên, Hà Nội"
+"location_Phúc Thọ, Hà Nội"
+"location_Phúc Yên, Vĩnh Phúc"
+"location_Phổ Yên, Thái Nguyên"
+"location_Phụng Hiệp, Hậu Giang"
+"location_Phủ Lý, Hà Nam"
+"location_Plei Ku, Gia Lai"
+"location_Quy Nhơn, Bình Định"
+"location_Quảng Ngãi, Quảng Ngãi"
+"location_Quảng Xương, Thanh Hóa"
+"location_Quảng Yên, Quảng Ninh"
+"location_Quận 1, Hồ Chí Minh"
+"location_Quận 10, Hồ Chí Minh"
+"location_Quận 11, Hồ Chí Minh"
+"location_Quận 12, Hồ Chí Minh"
+"location_Quận 2, Hồ Chí Minh"
+"location_Quận 3, Hồ Chí Minh"
+"location_Quận 4, Hồ Chí Minh"
+"location_Quận 5, Hồ Chí Minh"
+"location_Quận 6, Hồ Chí Minh"
+"location_Quận 7, Hồ Chí Minh"
+"location_Quận 8, Hồ Chí Minh"
+"location_Quận 9, Hồ Chí Minh"
+"location_Quế Võ, Bắc Ninh"
+"location_Quốc Oai, Hà Nội"
+"location_Quỳnh Phụ, Thái Bình"
+"location_Rạch Giá, Kiên Giang"
+"location_Sa Pa, Lào Cai"
+"location_Sa Đéc, Đồng Tháp"
+"location_Sóc Sơn, Hà Nội"
+"location_Sóc Trăng, Sóc Trăng"
+"location_Sông Công, Thái Nguyên"
+"location_Sông Cầu, Phú Yên"
+"location_Sông Hinh, Phú Yên"
+"location_Sơn Hòa, Phú Yên"
+"location_Sơn La, Sơn La"
+"location_Sơn Trà, Đà Nẵng"
+"location_Sơn Tây, Hà Nội"
+"location_Sơn Tịnh, Quảng Ngãi"
+"location_Sầm Sơn, Thanh Hóa"
+"location_Tam Bình, Vĩnh Long"
+"location_Tam Dương, Vĩnh Phúc"
+"location_Tam Kỳ, Quảng Nam"
+"location_Tam Nông, Phú Thọ"
+"location_Tam Đảo, Vĩnh Phúc"
+"location_Thanh Hà, Hải Dương"
+"location_Thanh Hóa, Thanh Hóa"
+"location_Thanh Khê, Đà Nẵng"
+"location_Thanh Liêm, Hà Nam"
+"location_Thanh Oai, Hà Nội"
+"location_Thanh Sơn, Phú Thọ"
+"location_Thanh Thủy, Phú Thọ"
+"location_Thanh Trì, Hà Nội"
+"location_Thanh Xuân, Hà Nội"
+"location_Thuận An, Bình Dương"
+"location_Thuận Bắc, Ninh Thuận"
+"location_Thuận Nam, Ninh Thuận"
+"location_Thuận Thành, Bắc Ninh"
+"location_Thái Bình, Thái Bình"
+"location_Thái Hòa, Nghệ An"
+"location_Thái Nguyên, Thái Nguyên"
+"location_Thái Thuỵ, Thái Bình"
+"location_Thăng Bình, Quảng Nam"
+"location_Thường Tín, Hà Nội"
+"location_Thạch Thành, Thanh Hóa"
+"location_Thạch Thất, Hà Nội"
+"location_Thạnh Hóa, Long An"
+"location_Thạnh Phú, Bến Tre"
+"location_Thọ Xuân, Thanh Hóa"
+"location_Thống Nhất, Đồng Nai"
+"location_Thới Lai, Cần Thơ"
+"location_Thủ Dầu Một, Bình Dương"
+"location_Thủ Thừa, Long An"
+"location_Thủ Đức, Hồ Chí Minh"
+"location_Thủy Nguyên, Hải Phòng"
+"location_Tiên Du, Bắc Ninh"
+"location_Tiên Lãng, Hải Phòng"
+"location_Tiên Yên, Quảng Ninh"
+"location_Tiền Hải, Thái Bình"
+"location_Triệu Sơn, Thanh Hóa"
+"location_Trà Vinh, Trà Vinh"
+"location_Trà Ôn, Vĩnh Long"
+"location_Trường Sa, Khánh Hòa"
+"location_Trảng Bom, Đồng Nai"
+"location_Trảng Bàng, Tây Ninh"
+"location_Trần Văn Thời, Cà Mau"
+"location_Trần Đề, Sóc Trăng"
+"location_Tuy An, Phú Yên"
+"location_Tuy Hòa, Phú Yên"
+"location_Tuy Phong, Bình Thuận"
+"location_Tuy Phước, Bình Định"
+"location_Tuy Đức, Đắk Nông"
+"location_Tuyên Quang, Tuyên Quang"
+"location_Tánh Linh, Bình Thuận"
+"location_Tân An, Long An"
+"location_Tân Biên, Tây Ninh"
+"location_Tân Bình, Hồ Chí Minh"
+"location_Tân Châu, Tây Ninh"
+"location_Tân Lạc, Hòa Bình"
+"location_Tân Phú Đông, Tiền Giang"
+"location_Tân Phú, Hồ Chí Minh"
+"location_Tân Phú, Đồng Nai"
+"location_Tân Phước, Tiền Giang"
+"location_Tân Sơn, Phú Thọ"
+"location_Tân Thạnh, Long An"
+"location_Tân Trụ, Long An"
+"location_Tân Uyên, Bình Dương"
+"location_Tân Yên, Bắc Giang"
+"location_Tây Hồ, Hà Nội"
+"location_Tây Ninh, Tây Ninh"
+"location_Tư Nghĩa, Quảng Ngãi"
+"location_Tứ Kỳ, Hải Dương"
+"location_Từ Sơn, Bắc Ninh"
+"location_U Minh, Cà Mau"
+"location_Uông Bí, Quảng Ninh"
+"location_Vinh, Nghệ An"
+"location_Việt Trì, Phú Thọ"
+"location_Việt Yên, Bắc Giang"
+"location_Vân Canh, Bình Định"
+"location_Vân Đồn, Quảng Ninh"
+"location_Văn Giang, Hưng Yên"
+"location_Văn Lâm, Hưng Yên"
+"location_Vĩnh Bảo, Hải Phòng"
+"location_Vĩnh Cửu, Đồng Nai"
+"location_Vĩnh Hưng, Long An"
+"location_Vĩnh Long, Vĩnh Long"
+"location_Vĩnh Lợi, Bạc Liêu"
+"location_Vĩnh Thạnh, Cần Thơ"
+"location_Vĩnh Yên, Vĩnh Phúc"
+"location_Vũ Thư, Thái Bình"
+"location_Vũng Tàu, Bà Rịa Vũng Tàu"
+"location_Vạn Ninh, Khánh Hòa"
+"location_Vị Thanh, Hậu Giang"
+"location_Xuyên Mộc, Bà Rịa Vũng Tàu"
+"location_Xuân Lộc, Đồng Nai"
+"location_Yên Dũng, Bắc Giang"
+"location_Yên Lạc, Vĩnh Phúc"
+"location_Yên Lập, Phú Thọ"
+"location_Yên Mô, Ninh Bình"
+"location_Yên Mỹ, Hưng Yên"
+"location_Yên Phong, Bắc Ninh"
+"location_Yên Sơn, Tuyên Quang"
+"location_Yên Thế, Bắc Giang"
+"location_Yên Thủy, Hòa Bình"
+"location_Yên Định, Thanh Hóa"
+"location_Ân Thi, Hưng Yên"
+"location_Ô Môn, Cần Thơ"
+"location_Đan Phượng, Hà Nội"
+"location_Điện Bàn, Quảng Nam"
+"location_Đoan Hùng, Phú Thọ"
+"location_Đà Bắc, Hòa Bình"
+"location_Đà Lạt, Lâm Đồng"
+"location_Đô Lương, Nghệ An"
+"location_Đông Anh, Hà Nội"
+"location_Đông Hà, Quảng Trị"
+"location_Đông Hòa, Phú Yên"
+"location_Đông Hưng, Thái Bình"
+"location_Đông Sơn, Thanh Hóa"
+"location_Đông Triều, Quảng Ninh"
+"location_Đăk Hà, Kon Tum"
+"location_Đơn Dương, Lâm Đồng"
+"location_Đạ Huoai, Lâm Đồng"
+"location_Đạ Tẻh, Lâm Đồng"
+"location_Đại Lộc, Quảng Nam"
+"location_Đại Từ, Thái Nguyên"
+"location_Định Quán, Đồng Nai"
+"location_Đống Đa, Hà Nội"
+"location_Đồ Sơn, Hải Phòng"
+"location_Đồng Hới, Quảng Bình"
+"location_Đồng Phú, Bình Phước"
+"location_Đồng Xoài, Bình Phước"
+"location_Đức Huệ, Long An"
+"location_Đức Hòa, Long An"
+"location_Đức Trọng, Lâm Đồng"
+"location_Ứng Hòa, Hà Nội"
+district_1
+district_10
+district_11
+district_12
+district_2
+district_3
+district_4
+district_5
+district_6
+district_7
+district_8
+district_9
+district_An Dương
+district_An Lão
+district_An Minh
+district_An Nhơn
+district_Ba Vì
+district_Ba Đình
+district_Ba Đồn
+district_Biên Hòa
+district_Buôn Hồ
+district_Buôn Ma Thuột
+district_Buôn Đôn
+district_Bà Rịa
+district_Bàu Bàng
+district_Bác Ái
+district_Bát Xát
+district_Bình Chánh
+district_Bình Long
+district_Bình Lục
+district_Bình Minh
+district_Bình Sơn
+district_Bình Thạnh
+district_Bình Thủy
+district_Bình Tân
+district_Bình Xuyên
+district_Bình Đại
+district_Bù Đăng
+district_Bù Đốp
+district_Bạc Liêu
+district_Bảo Lâm
+district_Bảo Lộc
+district_Bắc Bình
+district_Bắc Giang
+district_Bắc Hà
+district_Bắc Kạn
+district_Bắc Ninh
+district_Bắc Trà My
+district_Bắc Tân Uyên
+district_Bắc Từ Liêm
+district_Bến Cát
+district_Bến Cầu
+district_Bến Lức
+district_Bến Tre
+district_Bỉm Sơn
+district_Bố Trạch
+district_Cai Lậy
+district_Cam Lâm
+district_Cam Ranh
+district_Cao Bằng
+district_Cao Lãnh
+district_Cao Phong
+district_Châu Thành
+district_Châu Thành A
+district_Châu Đốc
+district_Châu Đức
+district_Chí Linh
+district_Chơn Thành
+district_Chư Păh
+district_Chư Sê
+district_Chưprông
+district_Chương Mỹ
+district_Chợ Gạo
+district_Chợ Lách
+district_Chợ Mới
+district_Cà Mau
+district_Càng Long
+district_Cái Bè
+district_Cái Răng
+district_Cát Hải
+district_Cư Jút
+district_Cư Kuin
+district_Cư M'Gar
+district_Cần Giuộc
+district_Cần Giờ
+district_Cần Đước
+district_Cầu Giấy
+district_Cầu Ngang
+district_Cẩm Giàng
+district_Cẩm Khê
+district_Cẩm Lệ
+district_Cẩm Mỹ
+district_Cẩm Phả
+district_Củ Chi
+district_Cửa Lò
+district_Di Linh
+district_Diên Khánh
+district_Diễn Châu
+district_Duy Tiên
+district_Duy Xuyên
+district_Dăk Glong
+district_Dăk Mil
+district_Dăk R'Lấp
+district_Dăk Song
+district_Dĩ An
+district_Dương Kinh
+district_Dương Minh Châu
+district_Dầu Tiếng
+district_Ea H'Leo
+district_Gia Bình
+district_Gia Lâm
+district_Gia Lộc
+district_Gia Nghĩa
+district_Gia Viễn
+district_Giao Thủy
+district_Gio Linh
+district_Gò Công
+district_Gò Công Tây
+district_Gò Công Đông
+district_Gò Dầu
+district_Gò Vấp
+district_Hai Bà Trưng
+district_Hiệp Hòa
+district_Hoa Lư
+district_Hoài Đức
+district_Hoàn Kiếm
+district_Hoàng Mai
+district_Hoằng Hóa
+district_Huế
+district_Hà Tiên
+district_Hà Tĩnh
+district_Hà Đông
+district_Hàm Thuận Bắc
+district_Hàm Thuận Nam
+district_Hàm Tân
+district_Hòa Bình
+district_Hòa Thành
+district_Hòa Vang
+district_Hóc Môn
+district_Hưng Hà
+district_Hưng Nguyên
+district_Hưng Yên
+district_Hương Khê
+district_Hương Thủy
+district_Hạ Hòa
+district_Hạ Long
+district_Hải An
+district_Hải Châu
+district_Hải Dương
+district_Hải Hậu
+district_Hải Lăng
+district_Hồng Bàng
+district_Hồng Ngự
+district_Hội An
+district_Hớn Quản
+district_Ia Grai
+district_Kbang
+district_Khoái Châu
+district_Khánh Vĩnh
+district_Kim Bôi
+district_Kim Bảng
+district_Kim Thành
+district_Kim Động
+district_Kinh Môn
+district_Kiến An
+district_Kiến Thụy
+district_Kiến Tường
+district_Kon Plông
+district_Krông Buk
+district_Krông Năng
+district_Krông Pắc
+district_Kỳ Anh
+district_La Gi
+district_Lai Vung
+district_Liên Chiểu
+district_Long Biên
+district_Long Hồ
+district_Long Khánh
+district_Long Thành
+district_Long Xuyên
+district_Long Điền
+district_Long Đất
+district_Lào Cai
+district_Lâm Hà
+district_Lâm Thao
+district_Lê Chân
+district_Lý Nhân
+district_Lý Sơn
+district_Lăk
+district_Lương Sơn
+district_Lương Tài
+district_Lạc Dương
+district_Lạc Sơn
+district_Lạc Thủy
+district_Lạng Giang
+district_Lấp Vò
+district_Lập Thạch
+district_Lộc Ninh
+district_Lục Nam
+district_Lục Ngạn
+district_Mai Châu
+district_Mê Linh
+district_Móng Cái
+district_Mỏ Cày Bắc
+district_Mỏ Cày Nam
+district_Mộ Đức
+district_Mộc Châu
+district_Mỹ Hào
+district_Mỹ Tho
+district_Mỹ Đức
+district_Nam Giang
+district_Nam Sách
+district_Nam Trực
+district_Nam Từ Liêm
+district_Nam Định
+district_Nga Sơn
+district_Nghi Lộc
+district_Nghi Sơn
+district_Nghi Xuân
+district_Nghĩa Hưng
+district_Ngã Bảy
+district_Ngô Quyền
+district_Ngũ Hành Sơn
+district_Ngọc Lặc
+district_Nha Trang
+district_Nho Quan
+district_Nhà Bè
+district_Nhơn Trạch
+district_Ninh Bình
+district_Ninh Hòa
+district_Ninh Hải
+district_Ninh Kiều
+district_Ninh Phước
+district_Ninh Sơn
+district_Nông Cống
+district_Núi Thành
+district_Phan Rang-Tháp Chàm
+district_Phan Thiết
+district_Phong Điền
+district_Phù Cát
+district_Phù Cừ
+district_Phù Mỹ
+district_Phù Ninh
+district_Phú Bình
+district_Phú Giáo
+district_Phú Hòa
+district_Phú Lộc
+district_Phú Mỹ
+district_Phú Nhuận
+district_Phú Ninh
+district_Phú Quốc
+district_Phú Riềng
+district_Phú Thọ
+district_Phú Vang
+district_Phú Xuyên
+district_Phúc Thọ
+district_Phúc Yên
+district_Phổ Yên
+district_Phụng Hiệp
+district_Phủ Lý
+district_Plei Ku
+district_Quy Nhơn
+district_Quảng Ngãi
+district_Quảng Xương
+district_Quảng Yên
+district_Quế Võ
+district_Quốc Oai
+district_Quỳnh Phụ
+district_Rạch Giá
+district_Sa Pa
+district_Sa Đéc
+district_Sóc Sơn
+district_Sóc Trăng
+district_Sông Công
+district_Sông Cầu
+district_Sông Hinh
+district_Sơn Hòa
+district_Sơn La
+district_Sơn Trà
+district_Sơn Tây
+district_Sơn Tịnh
+district_Sầm Sơn
+district_Tam Bình
+district_Tam Dương
+district_Tam Kỳ
+district_Tam Nông
+district_Tam Đảo
+district_Thanh Hà
+district_Thanh Hóa
+district_Thanh Khê
+district_Thanh Liêm
+district_Thanh Oai
+district_Thanh Sơn
+district_Thanh Thủy
+district_Thanh Trì
+district_Thanh Xuân
+district_Thuận An
+district_Thuận Bắc
+district_Thuận Nam
+district_Thuận Thành
+district_Thái Bình
+district_Thái Hòa
+district_Thái Nguyên
+district_Thái Thuỵ
+district_Thăng Bình
+district_Thường Tín
+district_Thạch Thành
+district_Thạch Thất
+district_Thạnh Hóa
+district_Thạnh Phú
+district_Thọ Xuân
+district_Thống Nhất
+district_Thới Lai
+district_Thủ Dầu Một
+district_Thủ Thừa
+district_Thủ Đức
+district_Thủy Nguyên
+district_Tiên Du
+district_Tiên Lãng
+district_Tiên Yên
+district_Tiền Hải
+district_Triệu Sơn
+district_Trà Vinh
+district_Trà Ôn
+district_Trường Sa
+district_Trảng Bom
+district_Trảng Bàng
+district_Trần Văn Thời
+district_Trần Đề
+district_Tuy An
+district_Tuy Hòa
+district_Tuy Phong
+district_Tuy Phước
+district_Tuy Đức
+district_Tuyên Quang
+district_Tánh Linh
+district_Tân An
+district_Tân Biên
+district_Tân Bình
+district_Tân Châu
+district_Tân Lạc
+district_Tân Phú
+district_Tân Phú Đông
+district_Tân Phước
+district_Tân Sơn
+district_Tân Thạnh
+district_Tân Trụ
+district_Tân Uyên
+district_Tân Yên
+district_Tây Hồ
+district_Tây Ninh
+district_Tư Nghĩa
+district_Tứ Kỳ
+district_Từ Sơn
+district_U Minh
+district_Uông Bí
+district_Vinh
+district_Việt Trì
+district_Việt Yên
+district_Vân Canh
+district_Vân Đồn
+district_Văn Giang
+district_Văn Lâm
+district_Vĩnh Bảo
+district_Vĩnh Cửu
+district_Vĩnh Hưng
+district_Vĩnh Long
+district_Vĩnh Lợi
+district_Vĩnh Thạnh
+district_Vĩnh Yên
+district_Vũ Thư
+district_Vũng Tàu
+district_Vạn Ninh
+district_Vị Thanh
+district_Xuyên Mộc
+district_Xuân Lộc
+district_Yên Dũng
+district_Yên Lạc
+district_Yên Lập
+district_Yên Mô
+district_Yên Mỹ
+district_Yên Phong
+district_Yên Sơn
+district_Yên Thế
+district_Yên Thủy
+district_Yên Định
+district_Ân Thi
+district_Ô Môn
+district_Đan Phượng
+district_Điện Bàn
+district_Đoan Hùng
+district_Đà Bắc
+district_Đà Lạt
+district_Đô Lương
+district_Đông Anh
+district_Đông Hà
+district_Đông Hòa
+district_Đông Hưng
+district_Đông Sơn
+district_Đông Triều
+district_Đăk Hà
+district_Đơn Dương
+district_Đạ Huoai
+district_Đạ Tẻh
+district_Đại Lộc
+district_Đại Từ
+district_Định Quán
+district_Đống Đa
+district_Đồ Sơn
+district_Đồng Hới
+district_Đồng Phú
+district_Đồng Xoài
+district_Đức Huệ
+district_Đức Hòa
+district_Đức Trọng
+district_Ứng Hòa
+ward_unknown
+street_unknown
+direction_unknown
+position_unknown
+quality_unknown
+city_An Giang
+city_Bà Rịa Vũng Tàu
+city_Bình Dương
+city_Bình Phước
+city_Bình Thuận
+city_Bình Định
+city_Bạc Liêu
+city_Bắc Giang
+city_Bắc Kạn
+city_Bắc Ninh
+city_Bến Tre
+city_Cao Bằng
+city_Cà Mau
+city_Cần Thơ
+city_Gia Lai
+city_Hà Nam
+city_Hà Nội
+city_Hà Tĩnh
+city_Hòa Bình
+city_Hưng Yên
+city_Hải Dương
+city_Hải Phòng
+city_Hậu Giang
+city_Hồ Chí Minh
+city_Khánh Hòa
+city_Kiên Giang
+city_Kon Tum
+city_Long An
+city_Lào Cai
+city_Lâm Đồng
+city_Nam Định
+city_Nghệ An
+city_Ninh Bình
+city_Ninh Thuận
+city_Phú Thọ
+city_Phú Yên
+city_Quảng Bình
+city_Quảng Nam
+city_Quảng Ngãi
+city_Quảng Ninh
+city_Quảng Trị
+city_Sóc Trăng
+city_Sơn La
+city_Thanh Hóa
+city_Thái Bình
+city_Thái Nguyên
+city_Thừa Thiên Huế
+city_Tiền Giang
+city_Trà Vinh
+city_Tuyên Quang
+city_Tây Ninh
+city_Vĩnh Long
+city_Vĩnh Phúc
+city_Đà Nẵng
+city_Đắk Lắk
+city_Đắk Nông
+city_Đồng Nai
+city_Đồng Tháp
+features_unknown

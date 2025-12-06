@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký tài khoản</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(120deg, #43cea2, #185a9d);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    /* Container kính mờ */
+    .container {
+      background-color: rgba(255, 255, 255, 0.1); 
+      border: 1px solid rgba(255, 255, 255, 0.3); 
+      border-radius: 15px;
+      padding: 40px 30px;
+      width: 100%;
+      max-width: 350px;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); 
+      backdrop-filter: blur(5px); 
+      -webkit-backdrop-filter: blur(5px); 
+      text-align: center;
+    }
+    h2 {
+      color: white; 
+      margin-bottom: 20px;
+    }
+
+    /* Input */
+    input[name="username"],
+    input[name="email"], 
+    .password-container input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      font-size: 14px;
+      box-sizing: border-box;
+      border-radius: 8px;
+      
+      /* Hiệu ứng kính mờ */
+      background-color: rgba(255, 255, 255, 0.2); 
+      border: 1px solid rgba(255, 255, 255, 0.3); 
+      color: white; 
+    }
+
+    /* Khối mật khẩu */
+    .password-container {
+      position: relative;
+      width: 100%;
+      margin: 10px 0; 
+    }
+    
+    /* Ghi đè lại các tùy chỉnh riêng cho input mật khẩu */
+    .password-container input {
+      padding-right: 40px; 
+      margin: 0; 
+    }
+
+    /* Đổi màu chữ placeholder thành trắng mờ */
+    ::placeholder {
+      color: rgba(255, 255, 255, 0.7);
+      opacity: 1; 
+    }
+    :-ms-input-placeholder { 
+     color: rgba(255, 255, 255, 0.7);
+    }
+    ::-ms-input-placeholder { 
+     color: rgba(255, 255, 255, 0.7);
+    }
+
+    /* Đổi màu icon con mắt sang màu trắng */
+    .eye-icon {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      color: rgba(255, 255, 255, 0.7); 
+    }
+
+    /* Nút bấm */
+    button {
+      background-color: #185a9d;
+      color: white;
+      padding: 10px;
+      width: 100%; 
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: bold;
+      margin-top: 20px; 
+      box-sizing: border-box;
+    }
+    button:hover {
+      background-color: #144a81;
+    }
+    
+    /* Chữ bên dưới */
+    p {
+      margin-top: 15px;
+      font-size: 14px;
+      color: white; 
+    }
+    a {
+      color: white; 
+      text-decoration: none;
+      font-weight: bold; 
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* CSS cho flash message */
+    .msg {
+      color: yellow; 
+      font-size: 13px;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Đăng ký</h2>
+    
+    {% with messages = get_flashed_messages() %}
+        {% if messages %}
+            <div class="msg" style="margin-bottom: 15px;">
+                {% for message in messages %}
+                    {{ message }}
+                {% endfor %}
+            </div>
+        {% endif %}
+    {% endwith %}
+
+    <form method="POST">
+            <input name="username" placeholder="Tên đăng nhập " required>
+      
+            <input name="email" placeholder="Email " required>
+      
+      <div class="password-container">
+        <input type="password" name="password" id="password" placeholder="Mật khẩu " required>
+        <i class="fas fa-eye eye-icon" id="togglePassword"></i> 
+      </div>
+      
+      <button type="submit">Đăng ký</button>
+    </form>
+
+    <p>Đã có tài khoản? <a href="{{ url_for('login') }}">Đăng nhập</a></p>
+  </div>
+
+  <script>
+    const togglePassword = document.getElementById('togglePassword');
+    const passwordInput = document.getElementById('password');
+
+    togglePassword.addEventListener('click', function() {
+      const type = passwordInput.type === 'password' ? 'text' : 'password';
+      passwordInput.type = type;
+      this.classList.toggle('fa-eye-slash');
+    });
+  </script>
+</body>
+</html>
